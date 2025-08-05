@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Nightstand",
+    "price": 200,
+    "components": [
+      {
+        "id": "c1",
+        "name": "Side Cabinet",
+        "quantity": 2,
+        "subcomponents": [
+          {
+            "id": "s1",
+            "name": "Side Panel",
+            "material": "MDF 18mm",
+            "notes": "Carved design",
+            "count": 1,
+            "detailSize": { "length": 41.1, "width": 135.1, "thickness": 1.8 },
+            "cuttingSize": { "length": 41.5, "width": 135.5, "thickness": 1.8 },
+            "finalSize": { "length": 41, "width": 135, "thickness": 1.8 },
+            "veneerLayer": {
+              "inner": "White",
+              "outer": "Oak"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
